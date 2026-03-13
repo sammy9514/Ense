@@ -1,0 +1,120 @@
+import type { Product, Collection, Testimonial } from './types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 1,
+    name: 'PowerForm Leggings',
+    subtitle: 'Midnight Black',
+    price: '$88',
+    priceNum: 88,
+    image: '/p_pants.png',
+    category: 'bottoms',
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    isNew: true,
+  },
+  {
+    id: 2,
+    name: 'Sculpt Sports Bra',
+    subtitle: 'Deep Plum',
+    price: '$52',
+    priceNum: 52,
+    image: '/p_knit.png',
+    category: 'tops',
+    sizes: ['XS', 'S', 'M', 'L'],
+    isNew: true,
+  },
+  {
+    id: 3,
+    name: 'Oversized Hoodie',
+    subtitle: 'Ash Grey',
+    price: '$95',
+    priceNum: 95,
+    image: '/p_coat.png',
+    category: 'outerwear',
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+  },
+  {
+    id: 4,
+    name: 'Seamless Set',
+    subtitle: 'Sage + Black',
+    price: '$118',
+    priceNum: 118,
+    image: '/editorial.png',
+    category: 'sets',
+    sizes: ['XS', 'S', 'M', 'L'],
+    isNew: true,
+  },
+  {
+    id: 5,
+    name: 'Cargo Joggers',
+    subtitle: 'Charcoal',
+    price: '$76',
+    priceNum: 76,
+    image: '/p_dress.png',
+    category: 'bottoms',
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+  },
+  {
+    id: 6,
+    name: 'Ribbed Crop Tee',
+    subtitle: 'Phantom White',
+    price: '$42',
+    priceNum: 42,
+    image: '/p_knit.png',
+    category: 'tops',
+    sizes: ['XS', 'S', 'M', 'L'],
+  },
+];
+
+export const COLLECTIONS: Collection[] = [
+  {
+    id: 1,
+    tag: 'Train Hard',
+    title: 'Performance',
+    image: '/p_pants.png',
+  },
+  {
+    id: 2,
+    tag: 'The Drop',
+    title: 'Street Ready',
+    image: '/hero.png',
+    featured: true,
+  },
+  {
+    id: 3,
+    tag: 'New Season',
+    title: 'Seamless',
+    image: '/editorial.png',
+  },
+];
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    id: 1,
+    text: '"These are the only leggings I\'ve tried that don\'t roll down mid-squat. The fabric is unreal — supportive without being rigid."',
+    author: 'Kayla M.',
+    location: 'London, UK',
+    rating: 5,
+  },
+  {
+    id: 2,
+    text: '"I wore the seamless set for a 5k and immediately ordered two more. The fit is crazy flattering and it moves with you perfectly."',
+    author: 'Zoe A.',
+    location: 'Manchester, UK',
+    rating: 5,
+  },
+  {
+    id: 3,
+    text: '"Finally a brand that understands that gym wear should look just as good off the machine as on it. The street style is immaculate."',
+    author: 'Priya K.',
+    location: 'Birmingham, UK',
+    rating: 5,
+  },
+  {
+    id: 4,
+    text: '"ENSE has completely replaced my old gym wardrobe. The quality is elite and I love that it\'s made for women\'s bodies specifically."',
+    author: 'Amara O.',
+    location: 'Dubai, UAE',
+    rating: 5,
+  },
+];

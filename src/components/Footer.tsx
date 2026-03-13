@@ -1,0 +1,60 @@
+import { Instagram, Twitter } from 'lucide-react';
+
+export function Footer() {
+  const year = new Date().getFullYear();
+
+  return (
+    <footer>
+      <div className="footer-top">
+        <div className="footer-brand">
+          <p className="nav-logo">ENSE</p>
+          <p>
+            Premium athletic and street style built exclusively for women.
+            Move, sweat, and own it.
+          </p>
+        </div>
+
+        <div className="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#shop">New Arrivals</a></li>
+            <li><a href="#collections">Tops & Bras</a></li>
+            <li><a href="#collections">Leggings & Shorts</a></li>
+            <li><a href="#collections">Seamless Sets</a></li>
+            <li><a href="#collections">Hoodies & Jackets</a></li>
+          </ul>
+        </div>
+
+        <div className="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Care Instructions</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div className="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Affiliates</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <p>© {year} ENSE. All rights reserved. · <a href="#" style={{ opacity: 0.6, transition: 'opacity 0.2s' }}>Privacy Policy</a> · <a href="#" style={{ opacity: 0.6, transition: 'opacity 0.2s' }}>Terms</a></p>
+        <div className="footer-social">
+          <a href="#" aria-label="Instagram" id="footer-instagram"><Instagram size={16} strokeWidth={1.5} /></a>
+          <a href="#" aria-label="Twitter / X" id="footer-twitter"><Twitter size={16} strokeWidth={1.5} /></a>
+        </div>
+      </div>
+    </footer>
+  );
+}
