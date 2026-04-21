@@ -7,7 +7,6 @@ import { Marquee } from './components/Marquee';
 import { Collections } from './components/Collections';
 import { Products } from './components/Products';
 import { Story } from './components/Story';
-import { Testimonials } from './components/Testimonials';
 import { Newsletter } from './components/Newsletter';
 import { Footer } from './components/Footer';
 import { CartSidebar } from './components/CartSidebar';
@@ -49,7 +48,6 @@ function AppInner() {
         <Collections />
         <Products />
         <Story />
-        <Testimonials />
         <Newsletter />
       </main>
 

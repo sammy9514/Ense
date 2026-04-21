@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
-import { ShoppingBag, Search, Heart } from 'lucide-react';
-import { useCart } from '../context/CartContext';
+import { useState, useEffect } from "react";
+import { ShoppingBag, Search, Heart } from "lucide-react";
+import { useCart } from "../context/CartContext";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -9,31 +9,35 @@ export function Navbar() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   // lock body when menu open
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    document.body.style.overflow = menuOpen ? "hidden" : "";
   }, [menuOpen]);
 
   const navLinks = [
-    { href: '#collections', label: 'Collections' },
-    { href: '#shop', label: 'Shop' },
-    { href: '#story', label: 'Our Story' },
-    { href: '#newsletter', label: 'Journal' },
+    { href: "#collections", label: "Collections" },
+    { href: "#shop", label: "Shop" },
+    { href: "#story", label: "Our Story" },
+    { href: "#newsletter", label: "Journal" },
   ];
 
   return (
     <>
-      <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-        <a href="#" className="nav-logo">ENSE</a>
+      <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
+        <a href="#" className="nav-logo">
+          4ENSE
+        </a>
 
         <ul className="nav-links">
-          {navLinks.map(l => (
+          {navLinks.map((l) => (
             <li key={l.href}>
-              <a href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</a>
+              <a href={l.href} onClick={() => setMenuOpen(false)}>
+                {l.label}
+              </a>
             </li>
           ))}
         </ul>
@@ -57,26 +61,32 @@ export function Navbar() {
             className="nav-icon-btn"
             aria-label="Cart"
             id="nav-cart-btn"
-            onClick={() => dispatch({ type: 'OPEN' })}
+            onClick={() => dispatch({ type: "OPEN" })}
           >
             <ShoppingBag size={18} strokeWidth={1.5} />
-            <span className={`badge ${itemCount > 0 ? 'show' : ''}`}>{itemCount}</span>
+            <span className={`badge ${itemCount > 0 ? "show" : ""}`}>
+              {itemCount}
+            </span>
           </button>
           <button
-            className={`hamburger ${menuOpen ? 'open' : ''}`}
+            className={`hamburger ${menuOpen ? "open" : ""}`}
             aria-label="Menu"
             id="nav-hamburger-btn"
-            onClick={() => setMenuOpen(v => !v)}
+            onClick={() => setMenuOpen((v) => !v)}
           >
-            <span /><span /><span />
+            <span />
+            <span />
+            <span />
           </button>
         </div>
       </nav>
 
       {/* Mobile menu */}
-      <div className={`mobile-menu ${menuOpen ? 'open' : ''}`}>
-        {navLinks.map(l => (
-          <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</a>
+      <div className={`mobile-menu ${menuOpen ? "open" : ""}`}>
+        {navLinks.map((l) => (
+          <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)}>
+            {l.label}
+          </a>
         ))}
       </div>
     </>
