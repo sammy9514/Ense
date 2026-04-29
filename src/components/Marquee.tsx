@@ -1,4 +1,11 @@
-const ITEMS = ['New Drop', 'Built for Women', 'Free UK Shipping', 'Train Hard. Look Good.', 'Sustainable Activewear', 'Size XS–XL'];
+const ITEMS = [
+  "New Drop",
+  "Built for Women",
+  "Free UK Shipping",
+  "Your Identity",
+  "Sustainable Activewear",
+  "Size XS–XL",
+];
 
 export function Marquee() {
   const repeated = [...ITEMS, ...ITEMS, ...ITEMS, ...ITEMS];

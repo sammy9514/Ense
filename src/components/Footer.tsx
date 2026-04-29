@@ -1,4 +1,5 @@
-import { Instagram, Twitter } from "lucide-react";
+import { Instagram } from "lucide-react";
+import { FaTiktok } from "react-icons/fa";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -90,11 +91,19 @@ export function Footer() {
           </a>
         </p>
         <div className="footer-social">
-          <a href="#" aria-label="Instagram" id="footer-instagram">
+          <a
+            href="https://www.instagram.com/4ense.official_?igsh=NDV3Z2o2emFtYW1l&utm_source=qr"
+            aria-label="Instagram"
+            id="footer-instagram"
+          >
             <Instagram size={16} strokeWidth={1.5} />
           </a>
-          <a href="#" aria-label="Twitter / X" id="footer-twitter">
-            <Twitter size={16} strokeWidth={1.5} />
+          <a
+            href="https://www.tiktok.com/@4ense.official?is_from_webapp=1&sender_device=pc"
+            aria-label="Tiktok"
+            id="footer-tiktok"
+          >
+            <FaTiktok size={16} />
           </a>
         </div>
       </div>
